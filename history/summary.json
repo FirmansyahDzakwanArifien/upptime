@@ -186,22 +186,23 @@
     "url": "https://cyphera-game.itch.io/si-ngacir",
     "icon": "https://icons.duckduckgo.com/ip3/cyphera-game.itch.io.ico",
     "slug": "si-ngacir-itch-io",
-    "status": "down",
-    "uptime": "98.65%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "95.18%",
-    "uptimeMonth": "98.09%",
-    "uptimeYear": "98.65%",
+    "status": "up",
+    "uptime": "98.49%",
+    "uptimeDay": "90.16%",
+    "uptimeWeek": "93.78%",
+    "uptimeMonth": "97.76%",
+    "uptimeYear": "98.49%",
     "time": 479,
-    "timeDay": 85,
-    "timeWeek": 154,
-    "timeMonth": 206,
+    "timeDay": 228,
+    "timeWeek": 191,
+    "timeMonth": 215,
     "timeYear": 479,
     "dailyMinutesDown": {
       "2026-10-27": 347,
       "2026-12-10": 352,
       "2026-12-15": 486,
-      "2026-12-19": 0
+      "2026-12-20": 5,
+      "2026-12-19": 136
     }
   },
   {
